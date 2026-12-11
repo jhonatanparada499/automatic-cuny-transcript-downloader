@@ -15,6 +15,11 @@ keyring.set_password("cuny", "password", "YOUR_PASSWORD")
 keyring.set_password("cuny", "totp_secret", "YOUR_BASE32_SECRET")  
 ```
 
+## Environment
+```
+$ python3 -m venv venv
+```
+
 ## Future Features
 - Add docker container for app
 
