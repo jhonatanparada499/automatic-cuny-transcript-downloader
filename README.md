@@ -1,8 +1,11 @@
 # CUNY Transcript Downloader
 
 ## Quick Start
+1. Set the college variable to the name of your college in get_transcript.py
+
+2. Run following command assuming [keyring credentials](#Credentials-Setup) have been setup and an there is an virtual environment called "venv"(See how below in [Environment](#Environment)).
+
 ### Ubuntu/Debian
-Run following assuming [keyring credentials](#Credentials-Setup) have been setup and an there is an virtual environment called "venv" with the required dependencies.  
 ```
 $ bash run_get_transcript.sh
 ```
