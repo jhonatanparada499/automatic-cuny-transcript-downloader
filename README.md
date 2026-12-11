@@ -19,5 +19,10 @@ keyring.set_password("cuny", "totp_secret", "YOUR_BASE32_SECRET")
 - Implement manual downloading of file
 - Add docker container for app
 
+## Testing
+```
+$ playwright codegen
+```
+
 ## References
 - https://www.w3schools.com/python/python_virtualenv.asp  
